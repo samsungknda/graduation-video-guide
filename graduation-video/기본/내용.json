@@ -1,0 +1,61 @@
+{
+  "title": "2기 수료식 · 과정명",
+  "xf": 16,
+  "bpm": 130,
+  "bgm": { "gainDb": -13, "offset": 0, "fadeIn": 0, "fadeOut": 2.5 },
+  "scenes": [
+    { "id": "intro", "type": "intro", "dur": 5.8, "text": "인트로",
+      "view": { "kicker": "내일의 가능성을 만드는", "title": "청년희망배움터", "sub": "삼성 청년희망배움터 2기 · 과정명" } },
+    { "id": "T", "type": "card", "dur": 4, "text": "지역 → 교육 시간 세어 올리기",
+      "view": { "subs": ["{b:지역}", "{y:400시간}"], "sizes": [120, 300], "count": true } },
+
+    { "id": "P1", "type": "part", "dur": 2.5, "text": "1장 · 처음", "view": { "lines": ["처음,"], "part": "rect" } },
+    { "id": "1-1", "type": "gather", "dur": 7, "text": "첫 수업 (사진 4장)",
+      "view": { "ids": [], "tag": "지역 · 비즈니스기본", "subs": ["첫 수업 날의 교실을\n한 문장으로", "처음 만난 날의\n*분위기*를 한 문장으로"] } },
+    { "id": "1-2", "type": "full", "dur": 6, "text": "조별 활동 (사진 1장)",
+      "view": { "ids": [], "tag": "지역 · 비즈니스기본 · 조별 과제", "subs": ["함께 해낸 활동을\n한 문장으로"], "push": true } },
+    { "id": "1-3", "type": "row", "dur": 5.5, "text": "비즈니스기본 · OA (사진 3장)",
+      "view": { "ids": [], "tag": "지역 · 비즈니스기본 · OA", "subs": ["다시 배우기 시작한 순간을\n한 문장으로"] } },
+
+    { "id": "P2", "type": "part", "dur": 2.5, "text": "2장 · 배우고", "view": { "lines": ["배우고,"], "part": "pent" } },
+    { "id": "2-1", "type": "row", "dur": 8, "text": "이론 수업 (사진 2~3장)",
+      "view": { "ids": [], "tag": "지역 · 이론 수업", "subs": ["이론에서 어려웠던 점을\n한 문장으로", "그것을 *어떻게 넘었는지*\n한 문장으로"] } },
+    { "id": "2-2", "type": "card", "dur": 5.8, "text": "교육생 멘트 1",
+      "view": { "quote": { "text": "교육생에게 직접 들은 말 1,\n*강조할 말*은 별표로 감싸요", "by": "지역 · 과정명 교육생" } } },
+    { "id": "D", "type": "card", "dur": 3.3, "text": "이론에서 실습으로",
+      "view": { "subs": ["이론에서,", "손으로."], "size": 130, "cut": true } },
+    { "id": "3-1", "type": "row", "dur": 5.5, "text": "실습 1 (사진 3장)",
+      "view": { "ids": [], "tag": "지역 · 실습 내용", "subs": ["손으로 익힌 과정을\n한 문장으로"], "cut": true } },
+    { "id": "3-2", "type": "gather", "dur": 7.4, "text": "실습 2 (사진 4장)",
+      "view": { "ids": [], "tag": "지역 · 실습 내용", "subs": ["강사님과 함께한 실습을\n한 문장으로"], "push": true, "cut": true } },
+    { "id": "3-3", "type": "side", "dur": 5.6, "text": "실습 3 (세로 사진 1장)",
+      "view": { "ids": [], "tag": "지역 · 실습실", "size": 66, "subs": ["실력이 된 순간을\n*한 문장*으로"], "cut": true } },
+    { "id": "3-4", "type": "full", "dur": 6, "text": "교육생 멘트 2 (사진 1장)",
+      "view": { "ids": [], "tag": "지역 · 실습 내용", "quote": { "text": "교육생에게 직접 들은 말 2,\n*강조할 말*은 별표로 감싸요", "by": "지역 · 과정명 교육생", "at": "left" } } },
+
+    { "id": "P3", "type": "part", "dur": 2.5, "text": "3장 · 함께", "view": { "lines": ["함께,"], "part": "circle" } },
+    { "id": "4-1", "type": "row", "dur": 5.5, "text": "커리어설계 · 특강 (사진 3장)",
+      "view": { "ids": [], "tag": "지역 · 커리어설계", "subs": ["특강에서 들은 이야기를\n한 문장으로"] } },
+    { "id": "4-2", "type": "grid", "dur": 5, "text": "함께한 시간 (사진 4장)",
+      "view": { "ids": [], "tag": "지역 · 함께한 시간", "subs": ["동료와 함께한 시간을\n한 문장으로"] } },
+    { "id": "4-3", "type": "full", "dur": 5, "text": "견학 또는 스페셜데이 (사진 1장)",
+      "view": { "ids": [], "tag": "지역 · 현장 견학", "at": "center", "size": 96, "subs": ["넓어진 시야를\n*한 문장*으로"], "push": true } },
+    { "id": "L", "type": "card", "dur": 6.5, "text": "교육생 멘트 3",
+      "view": { "quote": { "text": "교육생에게 직접 들은 말 3,\n*강조할 말*은 별표로 감싸요", "by": "지역 · 과정명 교육생" } } },
+    { "id": "5-1", "type": "gather", "dur": 7.5, "text": "단체사진 (사진 3장)",
+      "view": { "ids": [], "tone": "yellow", "cap": ["과정명 2기\n{y:400시간}"], "push": true } },
+
+    { "id": "outro", "type": "outro", "dur": 16.4, "text": "사진 모자이크 → 로고", "view": { "cities": "지역", "hold": 1.4 } },
+    { "id": "ending", "type": "ending", "dur": 9.2, "text": "엔딩",
+      "view": { "lines2": ["이제,\n각자의 새로운 시작으로", "수료생 여러분의 다음 걸음을\n삼성 *청년희망배움터*가 응원합니다!"] } }
+  ],
+  "sfx": [
+    { "scene": "T", "at": 2.1, "file": "v7_tick_rise.wav", "gainDb": -12 },
+    { "scene": "T", "at": 2.88, "file": "impact_low.wav", "gainDb": -11 },
+    { "scene": "P1", "at": 0, "file": "v2_whoosh_deep.mp3", "gainDb": -1 },
+    { "scene": "P2", "at": 0, "file": "v2_whoosh_deep.mp3", "gainDb": -1 },
+    { "scene": "P3", "at": 0, "file": "v2_whoosh_deep.mp3", "gainDb": -1 },
+    { "scene": "L", "at": 0, "file": "impact_low.wav", "gainDb": -11 },
+    { "scene": "outro", "at": 11.2, "file": "impact_low.wav", "gainDb": -11 }
+  ]
+}
