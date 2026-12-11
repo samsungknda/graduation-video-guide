@@ -1,6 +1,6 @@
 // 수료식 영상 틀: 작업 폴더의 내용.json을 읽어 HyperFrames 프로젝트(작업 폴더\영상)를 만든다.
 //   node 만들기.mjs <작업 폴더>
-// 작업 폴더: 내용.json · 사진목록.json · 사진\ · 작은사진\ · 음악\ · 로고\(full.webp, brand_ref.jpg, 도형.json) · 영상조각\
+// 작업 폴더: 내용.json · 사진목록.json · 사진\ · 작은사진\ · 음악\ · 로고\(full.webp, brand_ref.jpg, 도형.json) · 영상조각\ · 효과음\(과정별로 더한 소리)
 // 화면 시간은 전부 프레임(30fps)으로 적고, 파일에 쓸 때 초로 바꾼다.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -495,7 +495,7 @@ if (bgm.file) {
 (TL.sfx ?? []).forEach((x, i) => {
   const s = SCENES.find((y) => y.id === x.scene);
   if (!s || x.mute) return;
-  const name = path.basename(x.file), f = path.join(HERE, '효과음', name);
+  const name = path.basename(x.file), own = path.join(WORK, '효과음', name), f = fs.existsSync(own) ? own : path.join(HERE, '효과음', name);
   if (!copy(f, A(`sound/${name}`))) return;
   const st = s.from + Math.round(x.at * FPS), rate = x.rate ?? 1;
   const d = Math.min((x.trim ? x.trim[1] : Math.min(4, length(f))) / rate, (TOTAL - st) / FPS);

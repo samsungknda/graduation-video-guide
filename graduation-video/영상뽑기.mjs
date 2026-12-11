@@ -1,6 +1,6 @@
 // 만들어진 영상 프로젝트를 MP4로 뽑고 소리 크기를 맞춘다.
 //   node 영상뽑기.mjs <작업 폴더> [시안|최종]
-// 시안: 빠르게, 시안\시안N.mp4 · 최종: 높은 화질, 완성\영상 제목.mp4
+// 시안: 빠르게, 시안\시안N.mp4 + 시안N_내용.json · 최종: 높은 화질, 완성\영상 제목.mp4
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -31,4 +31,6 @@ if (v && Number.isFinite(Number(v.input_i))) {
   ok = ff(['-i', raw, '-c:v', 'copy', '-af', a, '-ar', '48000', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out]).status === 0;
 }
 if (ok) fs.rmSync(raw); else fs.renameSync(raw, out);
+// 되돌릴 수 있게 이 시안을 만든 구성도 함께 남긴다 (시안N_내용.json)
+if (!FINAL) fs.copyFileSync(path.join(WORK, '내용.json'), path.join(dir, name.replace('.mp4', '_내용.json')));
 console.log(`완료: ${out} (${((Date.now() - started) / 60000).toFixed(1)}분${ok ? '' : ' · 소리 크기 조정 안 함'})`);
